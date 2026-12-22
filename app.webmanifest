@@ -1,0 +1,1 @@
+{ "name": "Mes aventures bikepacking", "short_name": "Aventures", "start_url": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#12503a", "icons": [{ "src": "./icone.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "./icone-512.png", "sizes": "512x512", "type": "image/png" }] }
