@@ -1,5 +1,5 @@
 // Garde la coquille de l'app dans le téléphone, pour qu'elle s'ouvre sans réseau.
-const CACHE = 'aventures-6dc78a456c1c', FICHIERS = ["app.webmanifest","assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2","assets/index-BNQXyP8y.js","assets/index-CQm7dTnD.css","assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","icone-180.png","icone-512.png","icone.svg","index.html"];
+const CACHE = 'aventures-1a1866a6de69', FICHIERS = ["app.webmanifest","assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2","assets/index-C8L7wZt9.js","assets/index-CrG62E3J.css","assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","icone-180.png","icone-512.png","icone.svg","index.html"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS.map(f => new Request('./' + f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('aventures-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
